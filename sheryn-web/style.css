@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f6efe4;
+  color: #243322;
+}
+
+.hero {
+  background: #2f4b3a;
+  color: #f5e7c8;
+  padding: 40px;
+  min-height: 100vh;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  color: #f5e7c8;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.btn {
+  background: #f7a823;
+  padding: 10px 20px;
+  border-radius: 30px;
+  color: black;
+}
+
+.hero-content {
+  margin-top: 100px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 100px;
+  line-height: 0.9;
+}
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 80px;
+  gap: 50px;
+}
+
+.about img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 60px;
+  gap: 50px;
+}
+
+.skills {
+  background: #2f4b3a;
+  color: #fff;
+  padding: 60px;
+}
+
+.skill-grid span {
+  background: black;
+  padding: 10px 20px;
+  margin: 10px;
+  display: inline-block;
+  border-radius: 20px;
+}
+
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 40px;
+}
+
+.scroll-btn {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #f7a823;
+  padding: 15px 30px;
+  border-radius: 40px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
